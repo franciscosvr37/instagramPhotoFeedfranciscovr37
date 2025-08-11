@@ -1,0 +1,48 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    background: rgb(206, 200, 200);
+    margin: 0;
+}
+header{
+    background: white;
+    margin: 0;
+}
+h1 , h2{
+    margin: 0;
+    padding: 5px;
+}
+.titulopost{
+    margin: auto ;
+    text-align: center;
+}
+.container{
+    width: 600px;
+    margin: auto;
+}
+
+.titulo{
+    width: 80%;
+    display: inline-block;
+}
+.date{
+    width: 20%;
+    display: inline-block;
+    text-align: right;
+    padding: 5px;
+}
+.headerpost{
+    background: white;
+    margin-top: 20px;
+    width: 600px;
+    height: 40px;
+}
+img{
+    width: 100%;
+}
+.detail p{
+    margin: 0;
+    padding: 5px;
+    background: white;
+}
